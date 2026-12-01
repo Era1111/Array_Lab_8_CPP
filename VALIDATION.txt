@@ -1,0 +1,7 @@
+20 C++17 programs compiled successfully with clang++.
+400 compiled execution checks passed.
+5000 independent brute-force algorithm comparisons passed.
+UI logic smoke checks: 20 tasks × 3 languages, next/back/end navigation.
+JavaScript syntax checked with Node VM.
+Visual browser QA was unavailable because local serving and file preview were restricted.
+The reference site could not be fetched in this environment.
